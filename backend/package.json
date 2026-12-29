@@ -9,7 +9,9 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
-    "seed:admin": "node scripts/seedAdmin.js"
+    "seed:admin": "node scripts/seedAdmin.js",
+    "mock": "node scripts/mockFraud.js",
+    "checkout": "node scripts/checkoutTest.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
@@ -20,6 +22,7 @@
     "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.7",
+    "razorpay": "^2.9.9",
     "zod": "^4.6.7"
   }
 }
